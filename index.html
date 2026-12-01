@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El invierno demográfico</title>
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WVR956K88T"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-WVR956K88T');
+  </script>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <h1>El invierno demográfico</h1>
+    <p class="subtitle">En 2025, murieron 136.214 personas y nacieron 68.064 en Cuba. El doble.</p>
+    <p class="source-small">Fuente: ONEI, Indicadores Demográficos de Cuba 2025</p>
+  </header>
+
+  <main>
+    <section id="grafico">
+      <h2>Nacimientos vs. Defunciones (2025)</h2>
+      <canvas id="graficoProvincias"></canvas>
+      <p class="source-small">Fuente: ONEI, Indicadores Demográficos de Cuba y sus Territorios 2025.</p>
+    </section>
+
+    <section id="contexto">
+      <p>No es un dato aislado. Cuba enfrenta un invierno demográfico: la población envejece y la fuerza joven se reduce. Por cada niño que nace, hay dos personas que mueren.</p>
+    </section>
+
+    <section id="pregunta">
+      <h2>Lo que este dato no responde</h2>
+      <p class="big-question">¿Quién cuidará a los mayores y sostendrá la economía cuando la fuerza joven se extingue?</p>
+    </section>
+
+    <section id="enlaces">
+      <a href="#" class="btn">Mira el reel</a>
+      <a href="#" class="btn">Descarga el afiche</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Fuente: ONEI, Indicadores Demográficos de Cuba y sus Territorios 2025, Centro de Estudios de Población y Desarrollo (CEPDE).</p>
+  </footer>
+
+  <script src="js/grafico.js" defer></script>
+</body>
+</html>
