@@ -4,7 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>El invierno demográfico</title>
+
+  <!-- Google Fonts: Poppins (títulos) e Inter (textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-WVR956K88T"></script>
@@ -14,36 +23,55 @@
     gtag('js', new Date());
     gtag('config', 'G-WVR956K88T');
   </script>
-
-  <!-- Chart.js -->
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 </head>
 <body>
   <header class="hero">
-    <h1>El invierno demográfico</h1>
-    <p class="subtitle">En 2025, murieron 136.214 personas y nacieron 68.064 en Cuba. El doble.</p>
-    <p class="source-small">Fuente: ONEI, Indicadores Demográficos de Cuba 2025</p>
+    <div class="hero-content">
+      <h1>El invierno demográfico</h1>
+      <p class="subtitle">En 2025, murieron 136.214 personas y nacieron 68.064 en Cuba. El doble.</p>
+      <a href="#dato" class="btn btn-primary">Explorar los datos</a>
+    </div>
   </header>
 
   <main>
-    <section id="grafico">
-      <h2>Nacimientos vs. Defunciones (2025)</h2>
-      <canvas id="graficoProvincias"></canvas>
-      <p class="source-small">Fuente: ONEI, Indicadores Demográficos de Cuba y sus Territorios 2025.</p>
+    <section id="dato" class="card section-dato">
+      <div class="dato-grid">
+        <div class="dato-chart">
+          <h2>Defunciones vs. Nacimientos (2025)</h2>
+          <div class="chart-wrapper">
+            <canvas id="graficoProvincias"></canvas>
+          </div>
+          <p class="source-small">Fuente: ONEI, Indicadores Demográficos 2025.</p>
+        </div>
+
+        <aside class="dato-contexto">
+          <h3>El dato</h3>
+          <p>No es un dato aislado. Es una tendencia que lleva años. La población envejece y la fuerza joven se reduce.</p>
+          <p class="source-small">Fuente: ONEI, Indicadores Demográficos 2025.</p>
+        </aside>
+      </div>
     </section>
 
-    <section id="contexto">
-      <p>No es un dato aislado. Cuba enfrenta un invierno demográfico: la población envejece y la fuerza joven se reduce. Por cada niño que nace, hay dos personas que mueren.</p>
-    </section>
-
-    <section id="pregunta">
-      <h2>Lo que este dato no responde</h2>
+    <section id="pregunta" class="section-pregunta">
+      <h2>La pregunta</h2>
       <p class="big-question">¿Quién cuidará a los mayores y sostendrá la economía cuando la fuerza joven se extingue?</p>
     </section>
 
-    <section id="enlaces">
-      <a href="#" class="btn">Mira el reel</a>
-      <a href="#" class="btn">Descarga el afiche</a>
+    <section id="explorar" class="card section-explorar">
+      <h2>Los números no lo cuentan todo.</h2>
+      <p class="intro">El dato es solo el principio. Explora las otras dos piezas de este proyecto para entender la historia completa.</p>
+
+      <div class="piezas-grid">
+        <article class="pieza">
+          <p>Detrás de estas cifras hay historias humanas. Mira el reel en Instagram.</p>
+          <a href="#" class="btn btn-secondary">Mira el reel</a>
+        </article>
+
+        <article class="pieza">
+          <p>Lleva el dato contigo. Descarga el afiche para compartir.</p>
+          <a href="#" class="btn btn-secondary">Descarga el afiche</a>
+        </article>
+      </div>
     </section>
   </main>
 

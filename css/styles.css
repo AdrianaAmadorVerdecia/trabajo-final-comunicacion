@@ -4,129 +4,268 @@
   box-sizing: border-box;
 }
 
+:root {
+  --azul-oscuro: #0d1b2a;
+  --azul-medio: #1b263b;
+  --naranja: #ff7b00;
+  --naranja-hover: #e66e00;
+  --rojo: #e63946;
+  --azul-dato: #457b9d;
+  --fondo: #f8f9fa;
+  --texto: #212529;
+  --texto-suave: #6c757d;
+  --borde: #e9ecef;
+}
+
 body {
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  background-color: #f8f9fa;
-  color: #212529;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);
   line-height: 1.6;
 }
 
+h1,
+h2,
+h3 {
+  font-family: "Poppins", system-ui, sans-serif;
+  line-height: 1.2;
+}
+
+/* ---------- Hero ---------- */
 .hero {
-  background-color: #ffffff;
-  border-bottom: 6px solid #0d6efd;
+  background: linear-gradient(135deg, var(--azul-oscuro), var(--azul-medio));
+  color: #ffffff;
   text-align: center;
-  padding: 5rem 2rem;
+  padding: 6rem 2rem;
+}
+
+.hero-content {
+  max-width: 820px;
+  margin: 0 auto;
 }
 
 .hero h1 {
   font-size: 3.5rem;
-  color: #0d6efd;
-  margin-bottom: 1rem;
+  font-weight: 800;
+  margin-bottom: 1.25rem;
 }
 
 .hero .subtitle {
-  font-size: 1.3rem;
-  color: #495057;
+  font-size: 1.35rem;
+  color: #d7e1ea;
+  margin-bottom: 2.25rem;
+}
+
+/* ---------- Botones ---------- */
+.btn {
+  display: inline-block;
+  padding: 1rem 2.25rem;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-primary {
+  background-color: var(--naranja);
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(255, 123, 0, 0.35);
+}
+
+.btn-primary:hover {
+  background-color: var(--naranja-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(255, 123, 0, 0.45);
+}
+
+.btn-secondary {
+  background-color: var(--azul-oscuro);
+  color: #ffffff;
+  align-self: flex-start;
+}
+
+.btn-secondary:hover {
+  background-color: var(--azul-medio);
+  transform: translateY(-2px);
+}
+
+/* ---------- Layout ---------- */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 2.5rem;
+  box-shadow: 0 10px 30px rgba(13, 27, 42, 0.07);
+  margin-bottom: 2.5rem;
+}
+
+/* ---------- Sección 1: El Dato ---------- */
+.section-dato {
+  margin-top: -4rem;
+  position: relative;
+}
+
+.dato-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.dato-chart h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.25rem;
+  color: var(--azul-oscuro);
+}
+
+.chart-wrapper {
+  position: relative;
+  height: 400px;
+}
+
+.dato-contexto {
+  background-color: #f1f5f9;
+  border-radius: 12px;
+  padding: 2rem;
+  border-top: 4px solid var(--azul-dato);
+}
+
+.dato-contexto h3 {
+  font-size: 1.2rem;
+  color: var(--azul-oscuro);
+  margin-bottom: 0.75rem;
+}
+
+.dato-contexto p {
   margin-bottom: 1rem;
 }
 
 .source-small {
   font-size: 0.8rem;
-  color: #6c757d;
+  color: var(--texto-suave);
+  margin-top: 0.75rem;
 }
 
-main {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 2rem;
-}
-
-section {
-  margin-bottom: 3rem;
-}
-
-#grafico {
-  background-color: #ffffff;
-  padding: 2rem;
-  border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
-}
-
-#grafico h2 {
-  margin-bottom: 1rem;
-}
-
-#grafico canvas {
-  display: block;
-  width: 100% !important;
-  height: 400px !important;
-}
-
-#grafico .source-small {
-  margin-top: 1rem;
-}
-
-#contexto {
-  background-color: #e0f2fe;
-  padding: 2rem;
-  border-radius: 12px;
-  border-left: 6px solid #0d6efd;
-}
-
-#pregunta {
+/* ---------- Sección 2: La Pregunta ---------- */
+.section-pregunta {
   background-color: #fff3cd;
   color: #856404;
-  padding: 2rem;
-  border-radius: 12px;
-  border-left: 6px solid #ffc107;
+  border-left: 8px solid var(--naranja);
+  border-radius: 16px;
+  padding: 2.5rem;
+  margin-bottom: 2.5rem;
 }
 
-#pregunta h2 {
+.section-pregunta h2 {
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
   margin-bottom: 1rem;
 }
 
-#pregunta .big-question {
-  font-size: 1.8rem;
+.big-question {
+  font-size: 1.9rem;
   font-weight: 700;
+  font-family: "Poppins", system-ui, sans-serif;
+  line-height: 1.35;
 }
 
-.btn {
-  display: inline-block;
-  padding: 1rem 2rem;
-  background-color: #0d6efd;
-  color: #ffffff;
-  text-decoration: none;
-  border-radius: 8px;
-  margin-right: 1rem;
-  font-weight: bold;
-  transition: 0.3s;
+/* ---------- Sección 3: Explorar ---------- */
+.section-explorar h2 {
+  font-size: 2rem;
+  color: var(--azul-oscuro);
+  margin-bottom: 1rem;
 }
 
-.btn:hover {
-  background-color: #0b5ed7;
-  transform: translateY(-2px);
+.section-explorar .intro {
+  max-width: 720px;
+  margin-bottom: 2rem;
+  color: #495057;
 }
 
+.piezas-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.pieza {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  background-color: #f8f9fa;
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  padding: 2rem;
+}
+
+.pieza p {
+  font-size: 1.05rem;
+  color: #343a40;
+}
+
+/* ---------- Footer ---------- */
 footer {
   text-align: center;
-  font-size: 0.85rem;
-  color: #6c757d;
-  padding: 2rem;
+  padding: 2.5rem 1.5rem;
   border-top: 1px solid #dee2e6;
+  color: var(--texto-suave);
+  font-size: 0.85rem;
+  max-width: 900px;
+  margin: 0 auto;
 }
 
-@media (max-width: 600px) {
-  .hero h1 {
-    font-size: 2.5rem;
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .hero {
+    padding: 4rem 1.5rem;
   }
 
-  #pregunta .big-question {
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+
+  .hero .subtitle {
+    font-size: 1.1rem;
+  }
+
+  .section-dato {
+    margin-top: 0;
+  }
+
+  .dato-grid,
+  .piezas-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .card,
+  .section-pregunta {
+    padding: 1.75rem;
+  }
+
+  .big-question {
     font-size: 1.4rem;
+  }
+
+  .section-explorar h2 {
+    font-size: 1.6rem;
   }
 
   .btn {
     display: block;
-    margin-bottom: 1rem;
-    margin-right: 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  .btn-secondary {
+    align-self: stretch;
   }
 }
