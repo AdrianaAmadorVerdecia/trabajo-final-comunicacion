@@ -30,8 +30,8 @@ document.addEventListener('DOMContentLoaded', function () {
 
   contadores.forEach(animarContador);
 
-  /* ---------- Gráfico de líneas ---------- */
-  const canvas = document.getElementById('graficoTendencia');
+  /* ---------- Gráfico de barras comparativo ---------- */
+  const canvas = document.getElementById('graficoComparativo');
 
   if (!canvas) {
     return;
@@ -39,39 +39,22 @@ document.addEventListener('DOMContentLoaded', function () {
 
   canvas.setAttribute(
     'aria-label',
-    'Gráfico de líneas con la evolución de nacimientos y defunciones en Cuba entre 2023 y 2025'
+    'Gráfico de barras comparando 136.214 defunciones con 68.064 nacimientos en Cuba en 2025'
   );
 
   new Chart(canvas.getContext('2d'), {
-    type: 'line',
+    type: 'bar',
     data: {
-      labels: ['2023', '2024', '2025'],
+      labels: ['Defunciones', 'Nacimientos'],
       datasets: [
         {
-          label: 'Nacimientos',
-          data: [90000, 80000, 68064],
-          borderColor: '#457b9d',
-          backgroundColor: 'rgba(69, 123, 157, 0.12)',
-          pointBackgroundColor: '#457b9d',
-          pointBorderColor: '#ffffff',
-          pointRadius: 5,
-          pointHoverRadius: 7,
-          borderWidth: 3,
-          tension: 0.35,
-          fill: true
-        },
-        {
-          label: 'Defunciones',
-          data: [120000, 128000, 136214],
-          borderColor: '#e63946',
-          backgroundColor: 'rgba(230, 57, 70, 0.12)',
-          pointBackgroundColor: '#e63946',
-          pointBorderColor: '#ffffff',
-          pointRadius: 5,
-          pointHoverRadius: 7,
-          borderWidth: 3,
-          tension: 0.35,
-          fill: true
+          label: 'Personas (2025)',
+          data: [136214, 68064],
+          backgroundColor: ['#e63946', '#457b9d'],
+          borderColor: ['#c12836', '#356280'],
+          borderWidth: 1,
+          borderRadius: 10,
+          maxBarThickness: 120
         }
       ]
     },
@@ -82,21 +65,21 @@ document.addEventListener('DOMContentLoaded', function () {
         duration: 1300,
         easing: 'easeOutQuart'
       },
-      interaction: {
-        mode: 'index',
-        intersect: false
-      },
       plugins: {
         legend: {
-          labels: {
-            color: '#241a4d',
-            font: {
-              family: 'Inter, sans-serif',
-              size: 13,
-              weight: '600'
-            },
-            usePointStyle: true,
-            pointStyle: 'circle'
+          display: false
+        },
+        title: {
+          display: true,
+          text: 'Defunciones vs. Nacimientos en Cuba (2025)',
+          color: '#241a4d',
+          font: {
+            family: 'Montserrat, sans-serif',
+            size: 16,
+            weight: '700'
+          },
+          padding: {
+            bottom: 20
           }
         },
         tooltip: {
@@ -115,9 +98,10 @@ document.addEventListener('DOMContentLoaded', function () {
           },
           padding: 12,
           cornerRadius: 8,
+          displayColors: true,
           callbacks: {
             label: function (contexto) {
-              return ' ' + contexto.dataset.label + ': ' + formatoMiles(contexto.parsed.y) + ' personas';
+              return ' ' + formatoMiles(contexto.parsed.y) + ' personas';
             }
           }
         }
@@ -153,8 +137,8 @@ document.addEventListener('DOMContentLoaded', function () {
             color: '#241a4d',
             font: {
               family: 'Inter, sans-serif',
-              size: 13,
-              weight: '600'
+              size: 14,
+              weight: '700'
             }
           },
           grid: {
