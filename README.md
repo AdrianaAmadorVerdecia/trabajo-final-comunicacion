@@ -6,11 +6,11 @@ Aquí se guarda todo el material del proyecto: el sitio web, los informes, las f
 
 ## Sitio web
 
-El sitio es un especial de datos de una página sobre el invierno demográfico en Cuba (nacimientos vs. defunciones en 2025), hecho solo con HTML, CSS y JavaScript puro.
+El sitio es un especial de datos de una página sobre el invierno demográfico en Cuba (nacimientos vs. defunciones, 2021–2025), hecho solo con HTML, CSS y JavaScript puro.
 
 - `index.html` — estructura del sitio
 - `css/styles.css` — estilos
-- `js/grafico.js` — contadores animados y gráfico de barras con Chart.js
+- `js/grafico.js` — contadores animados y gráfico de líneas de tendencia con Chart.js
 
 Publicado con GitHub Pages en:
 
