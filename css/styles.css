@@ -127,6 +127,29 @@ main {
   margin-top: 1rem;
 }
 
+/* ---------- Bloque de mensaje ---------- */
+.mensaje {
+  border-left: 8px solid var(--morado-claro);
+  background: linear-gradient(135deg, #ffffff 0%, #f7f3ff 100%);
+}
+
+.mensaje h2 {
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--morado);
+  margin-bottom: 1rem;
+}
+
+.mensaje p {
+  font-size: 1.12rem;
+  color: #3f3550;
+}
+
+.mensaje strong {
+  color: var(--morado-oscuro);
+}
+
 /* ---------- Sección 1: Tarjetas de datos ---------- */
 .stats-cards {
   display: grid;
