@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>El invierno demográfico</title>
 
-  <!-- Google Fonts: Poppins (títulos) e Inter (textos) -->
+  <!-- Google Fonts: Montserrat (títulos) e Inter (textos) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/styles.css">
 
@@ -27,50 +27,71 @@
 <body>
   <header class="hero">
     <div class="hero-content">
+      <p class="hero-kicker">Especial de datos · Demografía cubana</p>
       <h1>El invierno demográfico</h1>
-      <p class="subtitle">En 2025, murieron 136.214 personas y nacieron 68.064 en Cuba. El doble.</p>
-      <a href="#dato" class="btn btn-primary">Explorar los datos</a>
+      <p class="subtitle">En 2025, Cuba registró 68.064 nacimientos y 136.214 defunciones. El doble.</p>
+
+      <div class="hero-counters">
+        <div class="counter">
+          <span class="counter-number" data-target="136214">0</span>
+          <span class="counter-label">Defunciones</span>
+        </div>
+        <div class="counter">
+          <span class="counter-number" data-target="68064">0</span>
+          <span class="counter-label">Nacimientos</span>
+        </div>
+      </div>
     </div>
   </header>
 
   <main>
-    <section id="dato" class="card section-dato">
-      <div class="dato-grid">
-        <div class="dato-chart">
-          <h2>Defunciones vs. Nacimientos (2025)</h2>
-          <div class="chart-wrapper">
-            <canvas id="graficoProvincias"></canvas>
-          </div>
-          <p class="source-small">Fuente: ONEI, Indicadores Demográficos 2025.</p>
-        </div>
-
-        <aside class="dato-contexto">
-          <h3>El dato</h3>
-          <p>No es un dato aislado. Es una tendencia que lleva años. La población envejece y la fuerza joven se reduce.</p>
-          <p class="source-small">Fuente: ONEI, Indicadores Demográficos 2025.</p>
-        </aside>
-      </div>
+    <section class="stats-cards" aria-label="Datos clave de 2025">
+      <article class="stat-card">
+        <span class="stat-number">68.064</span>
+        <span class="stat-label">Nacimientos</span>
+      </article>
+      <article class="stat-card">
+        <span class="stat-number">136.214</span>
+        <span class="stat-label">Defunciones</span>
+      </article>
+      <article class="stat-card stat-card--ratio">
+        <span class="stat-number">2:1</span>
+        <span class="stat-label">Ratio de mortalidad vs natalidad</span>
+      </article>
     </section>
 
-    <section id="pregunta" class="section-pregunta">
-      <h2>La pregunta</h2>
+    <section class="panel chart-card">
+      <h2>Evolución de nacimientos y defunciones (2023–2025)</h2>
+      <div class="chart-wrapper">
+        <canvas id="graficoTendencia"></canvas>
+      </div>
+      <p class="source-small">Fuente: ONEI. Datos de 2025 oficiales. Años anteriores aproximados para mostrar tendencia.</p>
+    </section>
+
+    <section class="panel contexto">
+      <h2>El contexto</h2>
+      <p>No es un dato aislado. Cuba enfrenta un invierno demográfico: la población envejece y la fuerza joven se reduce. Por cada niño que nace, hay dos personas que mueren.</p>
+    </section>
+
+    <section class="pregunta">
       <p class="big-question">¿Quién cuidará a los mayores y sostendrá la economía cuando la fuerza joven se extingue?</p>
     </section>
 
-    <section id="explorar" class="card section-explorar">
-      <h2>Los números no lo cuentan todo.</h2>
-      <p class="intro">El dato es solo el principio. Explora las otras dos piezas de este proyecto para entender la historia completa.</p>
-
-      <div class="piezas-grid">
-        <article class="pieza">
-          <p>Detrás de estas cifras hay historias humanas. Mira el reel en Instagram.</p>
-          <a href="#" class="btn btn-secondary">Mira el reel</a>
-        </article>
-
-        <article class="pieza">
-          <p>Lleva el dato contigo. Descarga el afiche para compartir.</p>
-          <a href="#" class="btn btn-secondary">Descarga el afiche</a>
-        </article>
+    <section class="transmedia">
+      <h2>El dato es solo el principio.</h2>
+      <div class="transmedia-grid">
+        <a href="#" class="media-card">
+          <span class="media-tag">Reel</span>
+          <h3>Mira el Reel</h3>
+          <p class="media-subtitle">La historia humana</p>
+          <span class="media-cta">Ver en Instagram →</span>
+        </a>
+        <a href="#" class="media-card">
+          <span class="media-tag">Afiche</span>
+          <h3>Descarga el Afiche</h3>
+          <p class="media-subtitle">El golpe visual</p>
+          <span class="media-cta">Descargar →</span>
+        </a>
       </div>
     </section>
   </main>
