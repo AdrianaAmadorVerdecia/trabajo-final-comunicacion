@@ -133,14 +133,6 @@ main {
   background: linear-gradient(135deg, #ffffff 0%, #f7f3ff 100%);
 }
 
-.mensaje h2 {
-  font-size: 1.5rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--morado);
-  margin-bottom: 1rem;
-}
-
 .mensaje p {
   font-size: 1.12rem;
   color: #3f3550;
