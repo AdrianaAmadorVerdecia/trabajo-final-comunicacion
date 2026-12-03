@@ -84,26 +84,32 @@
     <section class="transmedia">
       <h2>El dato es solo el principio.</h2>
       <div class="transmedia-grid">
-        <a href="#" class="media-card">
+        <a href="https://www.instagram.com/reel/Dgdv5EDv6qA/" class="media-card" target="_blank" rel="noopener noreferrer">
           <span class="media-tag">Reel</span>
           <h3>Mira el Reel</h3>
           <p class="media-subtitle">La historia humana</p>
           <span class="media-cta">Ver en Instagram →</span>
         </a>
-        <a href="#" class="media-card">
+        <a href="img/afiche-invierno-demografico.jpg" class="media-card" data-lightbox aria-label="Ver el afiche del especial">
           <span class="media-tag">Afiche</span>
-          <h3>Descarga el Afiche</h3>
+          <h3>Ver el Afiche</h3>
           <p class="media-subtitle">El golpe visual</p>
-          <span class="media-cta">Descargar →</span>
+          <span class="media-cta">Ver afiche →</span>
         </a>
       </div>
     </section>
   </main>
+
+  <div class="lightbox" id="lightboxAfiche" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Afiche del especial">
+    <button class="lightbox-close" type="button" aria-label="Cerrar afiche">&times;</button>
+    <img src="img/afiche-invierno-demografico.jpg" alt="Afiche del especial sobre el invierno demográfico en Cuba" class="lightbox-img">
+  </div>
 
   <footer>
     <p>Fuente: ONEI, Indicadores Demográficos de Cuba y sus Territorios 2025, Centro de Estudios de Población y Desarrollo (CEPDE).</p>
   </footer>
 
   <script src="js/grafico.js" defer></script>
+  <script src="js/afiche.js" defer></script>
 </body>
 </html>
