@@ -15,3 +15,15 @@ El sitio es un especial de datos de una página sobre el invierno demográfico e
 Publicado con GitHub Pages en:
 
 https://adrianaamadorverdecia.github.io/trabajo-final-comunicacion/
+
+
+## Reel en Instagram 
+
+En este reel se transmite el tema tratado en el producto desde otra perspectiva, donde se humaniza el tema, atrayendo a personas identificadas con este y que comparten la misma opinión.
+Link: https://www.instagram.com/reel/Dgdv5EDv6qA/?gwpx=NmIwaWU0cGIwOTZj
+
+
+## Afiche
+
+Tiene como objetivo atraer a personas en físico a través de imagen y texto, haciéndolas reflexionar e interesarse en el tema del producto, invitando a investigar más sobre este en la fuente oficial. 
+
